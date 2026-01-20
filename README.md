@@ -2,6 +2,8 @@
 
 This is a deliberately vulnerable lab created for learning purposes.
 
+### Demo : https://vigoo0o.github.io/web-security-lab-HTML_Injection/
+
 ## Vulnerability
 - HTML Injection
 
