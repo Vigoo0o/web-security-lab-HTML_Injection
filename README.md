@@ -10,7 +10,9 @@ User input is directly rendered into the page using innerHTML without sanitizati
 
 ## How to Exploit
 Try entering:
+```html
 <h1>Injected</h1>
+```
 
 ## Fix
 - Sanitize user input
